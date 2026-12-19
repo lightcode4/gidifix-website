@@ -60,9 +60,13 @@
   .stack{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
   .stack span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--muted);font-size:14px}
 
-  .avatar{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--accent2),var(--accent));
-    display:grid;place-items:center;font:700 22px var(--head);color:#0b0f1a;margin-bottom:16px}
-  .role{color:var(--accent);font-size:14px;margin-bottom:8px}
+  .work{text-decoration:none;display:flex;flex-direction:column;transition:border-color .2s}
+  .work:hover,.work:focus-visible{border-color:var(--accent2)}
+  .work .visit{margin-top:18px;color:var(--accent);font:500 14px var(--head)}
+
+  .details{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+  .details a{text-decoration:none;overflow-wrap:anywhere}
+  .details a:hover,.details a:focus-visible{color:var(--accent)}
 
   /* contact */
   .contact{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
@@ -87,8 +91,8 @@
     <a class="logo" href="#top">gidi<b>fix</b></a>
     <ul class="links">
       <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
       <li><a href="#process">Process</a></li>
-      <li><a href="#team">Team</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <a class="btn" href="#contact">Start a project</a>
@@ -126,6 +130,17 @@
     </div>
   </section>
 
+  <section id="work">
+    <div class="wrap">
+      <div class="eyebrow">Work</div>
+      <h2>Things we've shipped</h2>
+      <div class="grid">
+        <a class="card work" href="https://lightcode4.github.io/incredible-harness/" target="_blank" rel="noopener"><h3><span class="icon" aria-hidden="true">◈</span>LightCode⁴</h3><p>A local-first AI harness for macOS, Windows and Linux: chat, library, models, missions, evals, git, security and team in one window, running on your machine against your own models.</p><span class="visit">View project ↗</span></a>
+        <a class="card work" href="https://lightcode4.github.io/kestremdm/" target="_blank" rel="noopener"><h3><span class="icon" aria-hidden="true">↓</span>KestremDM</h3><p>A cross-platform download manager built in Rust, with work-stealing segments, throttling, smart routing, streams and BitTorrent in a ~15 MB native app.</p><span class="visit">View project ↗</span></a>
+      </div>
+    </div>
+  </section>
+
   <section id="process">
     <div class="wrap">
       <div class="eyebrow">Process</div>
@@ -143,29 +158,17 @@
     </div>
   </section>
 
-  <section id="team">
-    <div class="wrap">
-      <div class="eyebrow">Team</div>
-      <h2>The people behind Gidifix</h2>
-      <p class="muted">A focused crew of engineers and designers.</p>
-      <!-- Replace placeholder names/roles with the real team -->
-      <div class="grid">
-        <div class="card"><div class="avatar">A</div><h3>Team Member</h3><div class="role">Lead Engineer</div><p>Architecture, backend, and keeping things fast.</p></div>
-        <div class="card"><div class="avatar">B</div><h3>Team Member</h3><div class="role">Frontend Engineer</div><p>Interfaces that feel quick and work for everyone.</p></div>
-        <div class="card"><div class="avatar">C</div><h3>Team Member</h3><div class="role">Mobile Engineer</div><p>Apps that people keep on their home screen.</p></div>
-        <div class="card"><div class="avatar">D</div><h3>Team Member</h3><div class="role">Product Designer</div><p>Turning ideas into flows users understand.</p></div>
-      </div>
-    </div>
-  </section>
-
   <section id="contact">
     <div class="wrap contact">
       <div>
         <div class="eyebrow">Contact</div>
         <h2>Got a project or a bug that won't die?</h2>
         <p class="muted">Tell us what you're building. We usually reply within one business day.</p>
-        <!-- Replace with the team's real address -->
-        <p>Email: <strong>hello@gidifix.com</strong></p>
+        <ul class="details">
+          <li>Email: <strong><a href="mailto:gidifix.software.team@proton.me">gidifix.software.team@proton.me</a></strong></li>
+          <li>Phone / WhatsApp: <strong><a href="tel:+16023165117">+1 (602) 316-5117</a></strong></li>
+          <li>Location: <strong>Remote, online</strong></li>
+        </ul>
       </div>
       <form id="contact-form">
         <label>Name <input name="name" required autocomplete="name"></label>
@@ -192,7 +195,7 @@
     e.preventDefault();
     const f = new FormData(e.target);
     const body = `${f.get('message')}\n\n— ${f.get('name')} (${f.get('email')})`;
-    location.href = `mailto:hello@gidifix.com?subject=${encodeURIComponent('Project enquiry from ' + f.get('name'))}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:gidifix.software.team@proton.me?subject=${encodeURIComponent('Project enquiry from ' + f.get('name'))}&body=${encodeURIComponent(body)}`;
     document.getElementById('sent').textContent = 'Opening your email app…';
   });
 </script>
