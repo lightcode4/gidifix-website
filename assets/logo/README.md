@@ -1,18 +1,22 @@
-# Gidifix logo — "The Replaced Part"
+# Gidifix logo — "Broken pieces, put back together"
 
-A lowercase g drawn from simple shapes. Its tail is a separate green piece, set a hair apart:
-the part that was broken and has been replaced.
+A gold shield-shaped G inside a ring of shards. Every shard is cut from one circle and set back in
+place with a thin seam; one section (top left, the speed lines) is still arriving.
 
 | File | Use |
 |---|---|
-| `gidifix-logo.svg` / `.png` | Full logo, light text, for dark backgrounds |
-| `gidifix-logo-ink.svg` | Full logo, dark text, for light backgrounds |
-| `gidifix-logo-mono.svg` | One colour (print, stamps, embroidery) |
-| `gidifix-icon.svg` / `gidifix-icon-512.png` | App / social avatar icon (dark rounded square) |
-| `gidifix-mark.svg` | The g on its own, for dark backgrounds |
-| `gidifix-mark-ink.svg` | The g on its own, for light backgrounds |
-| `gidifix-mark-mono.svg` | The g on its own, one colour |
+| `gidifix-logo.svg` / `gidifix-logo.png` | Main stacked logo (mark, GIDIFIX, tagline) for dark backgrounds; PNG is transparent |
+| `gidifix-logo-on-black.png` | Same, on the brand black, ready for social posts |
+| `gidifix-logo-light-bg.svg` | Stacked logo in deeper gold for light backgrounds |
+| `gidifix-logo-horizontal.svg` | Mark beside the name, for headers, email signatures, invoices |
+| `gidifix-logo-horizontal-light-bg.svg` | Horizontal, for light backgrounds |
+| `gidifix-mark.svg` | Shield and shards only, dark backgrounds |
+| `gidifix-mark-light-bg.svg` | Shield and shards only, light backgrounds |
+| `gidifix-mark-mono.svg` | One colour (print, stamps, embroidery, engraving) |
+| `gidifix-icon.svg` / `gidifix-icon-512.png` | App icon and social avatar: shield G only on black |
 
-Colours: ink `#0b0f1a`, light `#e8ecf5`, green `#4cf2a8` (on dark), green `#12a86a` (on light).
-Wordmark letters are outlined from Bricolage Grotesque Bold (SIL Open Font License), so no font is needed to display the files.
-Keep the gap between the g and its green tail; it is the idea of the logo.
+Colours: black `#0f1214`, gold gradient `#e9c983 → #c49a55 → #8a6431`,
+deep gold for light backgrounds `#b48a45 → #8a6431 → #5e421c`, tagline `#c7b08a`.
+
+Lettering is Bricolage Grotesque (SIL Open Font License), converted to shapes so no font is needed.
+Below about 48 px use `gidifix-icon.svg`: the shards turn to noise at small sizes.
