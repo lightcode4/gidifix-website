@@ -6,8 +6,8 @@ This is the original Gidifix logo, traced to clean vector paths: the gold shield
 
 On page load the hero logo plays an intro, and clicking the logo replays it:
 
-1. The view opens wide on the whole ring of broken glass as it bursts apart. Each cracked shard reflects code: ones and zeros, `</>`, `{ }`, `=>`, `$_`, hex and circuit traces.
-2. The shards fly back into place while the view settles.
+1. The view opens wide on the whole ring of clear broken glass (silver edges, no gold yet) as it bursts apart. Each cracked shard reflects code: ones and zeros, `</>`, `{ }`, `=>`, `$_`, hex and circuit traces.
+2. The glass floats for a few seconds, then the shards fly back into place while the view settles and their edges turn gold.
 3. The reflections fade, the G appears, and the text rises. The final state is exactly the original logo.
 4. The finished logo has a soft gold glow that slowly breathes, and a light sweeps across it every 12 seconds. A faint wave of reflections passes over the shards at the same interval.
 
